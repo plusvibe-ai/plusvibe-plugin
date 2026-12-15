@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plusvibe": {
+      "type": "http",
+      "url": "https://mcp.plusvibe.ai/mcp"
+    }
+  }
+}

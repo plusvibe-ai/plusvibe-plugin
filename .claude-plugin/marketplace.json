@@ -1,0 +1,19 @@
+{
+  "name": "plusvibe",
+  "owner": {
+    "name": "PlusVibe",
+    "url": "https://plusvibe.ai"
+  },
+  "metadata": {
+    "description": "The PlusVibe plugin: cold email built around warm-up and deliverability."
+  },
+  "plugins": [
+    {
+      "name": "plusvibe",
+      "source": "./",
+      "description": "Cold email built around warm-up and deliverability. Warm up mailboxes, check if they are ready, test inbox placement, protect domains, then launch campaigns and answer replies, from your AI assistant and with your PlusVibe login.",
+      "homepage": "https://help.plusvibe.ai/en/articles/12443858-plusvibe-ai-mcp-server",
+      "category": "productivity"
+    }
+  ]
+}
