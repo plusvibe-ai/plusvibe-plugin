@@ -1,7 +1,7 @@
 {
   "name": "plusvibe",
   "displayName": "PlusVibe",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Cold email built around warm-up and deliverability. Warm up mailboxes, check if they are ready, test inbox placement, protect domains, then launch campaigns and answer replies, from your AI assistant and with your PlusVibe login.",
   "author": {
     "name": "PlusVibe",
